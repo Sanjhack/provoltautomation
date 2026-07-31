@@ -1,11 +1,12 @@
-import { Menu, Phone } from "lucide-react";
+import { Menu, Phone, ArrowRight } from "lucide-react";
 import logo from "../assets/logo.png";
+import Container from "./common/Container";
 
 function Navbar() {
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm border-b border-slate-200">
-      <div className="w-full px-8 lg:px-16">
-        <div className="flex items-center justify-between h-20">
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white shadow-sm">
+      <Container>
+        <div className="flex h-20 items-center justify-between">
 
           {/* Logo */}
           <div className="flex items-center gap-3">
@@ -27,50 +28,75 @@ function Navbar() {
           </div>
 
           {/* Desktop Menu */}
-          <nav className="hidden lg:flex items-center gap-10 xl:gap-12 text-[15px] font-medium">
-            <a href="#" className="hover:text-blue-700 transition">
+          <nav className="hidden items-center gap-10 text-[15px] font-medium lg:flex xl:gap-12">
+            <a href="#" className="transition hover:text-[#0F4C81]">
               Home
             </a>
 
-            <a href="#about" className="hover:text-blue-700 transition">
+            <a href="#about" className="transition hover:text-[#0F4C81]">
               About
             </a>
 
-            <a href="#services" className="hover:text-blue-700 transition">
+            <a href="#services" className="transition hover:text-[#0F4C81]">
               Services
             </a>
 
-            <a href="#products" className="hover:text-blue-700 transition">
+            <a href="#products" className="transition hover:text-[#0F4C81]">
               Products
             </a>
 
-            <a href="#industries" className="hover:text-blue-700 transition">
+            <a href="#industries" className="transition hover:text-[#0F4C81]">
               Industries
             </a>
 
-            <a href="#contact" className="hover:text-blue-700 transition">
+            <a href="#contact" className="transition hover:text-[#0F4C81]">
               Contact
             </a>
           </nav>
 
           {/* Right Side */}
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-4">
 
+            {/* Call Button */}
             <a
               href="tel:+916386938712"
-              className="hidden md:flex items-center gap-2 text-slate-700 font-medium hover:text-blue-700 transition"
+              className="call-button"
             >
               <Phone size={18} />
-              +91 63869 38712
+              <span>Call</span>
             </a>
 
+            {/* Get Quote */}
             <a
               href="#contact"
-              className="hidden lg:block bg-[#0F4C81] hover:bg-blue-700 text-white px-5 py-3 rounded-xl font-semibold transition"
+              className="
+                hidden
+                lg:inline-flex
+                items-center
+                gap-2
+                rounded-xl
+                bg-orange-500
+                px-7
+                py-4
+                font-semibold
+                text-white
+                transition-all
+                duration-300
+                shadow-[0_0_20px_rgba(249,115,22,0.35)]
+                hover:-translate-y-1
+                hover:bg-orange-600
+                hover:shadow-[0_0_35px_rgba(249,115,22,0.60)]
+              "
             >
               Get Quote
+
+              <ArrowRight
+                size={18}
+                className="transition-transform duration-300 group-hover:translate-x-1"
+              />
             </a>
 
+            {/* Mobile Menu */}
             <button className="lg:hidden">
               <Menu size={28} />
             </button>
@@ -78,7 +104,7 @@ function Navbar() {
           </div>
 
         </div>
-      </div>
+      </Container>
     </header>
   );
 }

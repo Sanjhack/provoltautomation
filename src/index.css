@@ -7,8 +7,8 @@
 }
 
 * {
-  margin: 0;
-  padding: 0;
+  margin: 0.5;
+  padding: 0.5;
 }
 
 html {
@@ -21,6 +21,7 @@ body,
   width: 100%;
   min-height: 100%;
   overflow-x: hidden;
+  overscroll-behavior-x: none;
 }
 
 body {
@@ -57,4 +58,44 @@ button {
 ul,
 ol {
   list-style: none;
+}
+
+/* ===========================
+   Premium Call Button
+=========================== */
+
+.call-button {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-orange-500 px-8 py-4 font-semibold text-orange-500 transition-all duration-300;
+
+  background: rgba(249, 115, 22, 0.05);
+
+  box-shadow:
+    0 0 10px rgba(249, 115, 22, 0.30),
+    0 0 20px rgba(249, 115, 22, 0.18);
+}
+
+.call-button:hover {
+  @apply bg-orange-500 text-white;
+
+  box-shadow:
+    0 0 15px rgba(249, 115, 22, 0.60),
+    0 0 30px rgba(249, 115, 22, 0.45),
+    0 0 50px rgba(249, 115, 22, 0.30);
+}
+
+.call-button svg {
+  color: #f97316;
+  transition: all 0.3s ease;
+}
+
+.call-button:hover svg {
+  color: #ffffff;
+}
+
+.call-button span {
+  transition: all 0.3s ease;
+}
+
+.call-button:hover span {
+  color: #ffffff;
 }

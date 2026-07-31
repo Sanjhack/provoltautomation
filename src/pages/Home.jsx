@@ -6,10 +6,10 @@ import WhyChooseUs from "../components/WhyChooseUs";
 import Services from "../components/Services";
 import FeaturedProjects from "../components/FeaturedProjects";
 import Industries from "../components/Industries";
-
 import Testimonials from "../components/Testimonials";
 import FAQ from "../components/FAQ";
 import CTA from "../components/CTA";
+import Leadership from "../components/Leadership";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import ConsultationPopup from "../components/ConsultationPopup";
@@ -25,14 +25,13 @@ function Home() {
       <Services />
       <FeaturedProjects />
       <Industries />
-     
       <Testimonials />
       <FAQ />
       <CTA />
+      <Leadership />
       <Contact />
       <Footer />
 
-      
       <ConsultationPopup />
     </>
   );

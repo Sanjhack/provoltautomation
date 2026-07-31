@@ -214,16 +214,7 @@ export default function Services() {
           ))}
                   </div>
 
-        {/* Bottom CTA */}
-
-        <div className="mt-20 flex justify-center">
-
-          <div className="rounded-3xl border border-slate-200 bg-white px-10 py-8 shadow-xl">
-
-            
-          </div>
-
-        </div>
+       
               </Container>
     </section>
   );

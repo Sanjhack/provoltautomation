@@ -5,6 +5,7 @@ import controlPanels from "../assets/products/control-panels.jpg";
 import earthing from "../assets/products/earthing.jpg";
 import consultancy from "../assets/products/engineering-consultancy.jpg";
 import components from "../assets/products/components.jpg";
+import { Phone } from "lucide-react";
 
 import {
   ArrowRight,
@@ -263,9 +264,10 @@ export default function FeaturedProjects() {
 
                         <a
                           href="tel:+916386938712"
-                          className="rounded-xl border border-blue-500/30 px-8 py-4 font-semibold text-blue-300 transition hover:bg-blue-600 hover:text-white"
-                        >
-                          Call Now
+                          className="inline-flex items-center gap-3 rounded-xl border border-blue-500/30 px-8 py-4 font-semibold text-blue-300 transition duration-300 hover:bg-blue-600 hover:text-white"
+                          >     
+                         <Phone size={18} />
+                            Call Now
                         </a>
 
                       </div>
@@ -342,11 +344,17 @@ export default function FeaturedProjects() {
             </a>
 
             <a
-              href="tel:+916386938712"
-              className="rounded-xl border border-blue-500/30 px-8 py-4 font-semibold text-blue-300 transition duration-300 hover:bg-blue-600 hover:text-white"
-            >
-              +91 63869 38712
-            </a>
+  href="tel:+916386938712"
+  className="inline-flex items-center gap-3 rounded-xl border-2 border-orange-500 px-8 py-4 font-semibold text-orange-500 transition-all duration-300 shadow-[0_0_20px_rgba(249,115,22,0.35)] hover:-translate-y-1 hover:bg-orange-500 hover:text-white hover:shadow-[0_0_35px_rgba(249,115,22,0.75)]"
+>
+  <Phone
+    size={18}
+    className="text-orange-500 transition-colors duration-300 group-hover:text-white"
+  />
+  <span className="transition-colors duration-300">
+    Call Now
+  </span>
+</a>
 
           </div>
 
